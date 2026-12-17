@@ -3,7 +3,7 @@ this is a Todo list app, where users can create, manage, and delete tasks whenev
 
 how to run this project 
 -this project works on the web if you haven't installed android studio and the emulator .
--the pubsec.yaml file is indeed needed to manage dependancies, assests and meta-data
+the pubsec.yaml file is indeed needed to manage dependancies, assests and meta-data
 - created some unit tests for the Todo app:
 ## How to Run This Project
 
