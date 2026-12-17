@@ -4,13 +4,13 @@ this is a Todo list app, where users can create, manage, and delete tasks whenev
 how to run this project 
 -this project works on the web if you haven't installed android studio and the emulator .
 -the pubsec.yaml file is indeed needed to manage dependancies, assests and meta-data
-- created some unit tests for the Todo app
-**  cd the_directory
+- created some unit tests for the Todo app:
+- **  cd the_directory
 flutter test**
-to run the todo widgets run
-**flutter test test/widget_test.dart -r expanded**
+to run the todo widgets run:
+ **flutter test test/widget_test.dart -r expanded**
 - all the models , views and template are created inside the main_app instead of a separted one.
 - finally to run and see the project run:
-**  cd the_directory
+- **  cd the_directory
 flutter run -d chrome**
 
